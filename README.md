@@ -34,26 +34,7 @@ agent-reflection-advanced/
 ├── main.py
 ├── requirements.txt
 └── README.md
-🧠 Code Implementation
-1. Base Agent
 
-📸 Paste screenshot here
-
-2. Learning Agent
-
-📸 Paste screenshot here
-
-3. Monitor Agent
-
-📸 Paste screenshot here
-
-4. Coordinator Agent
-
-📸 Paste screenshot here
-
-5. Main Execution File
-
-📸 Paste screenshot here
 
 ⚙️ Key Concepts Implemented
 🔍 Introspection
